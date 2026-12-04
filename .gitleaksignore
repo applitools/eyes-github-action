@@ -1,0 +1,3 @@
+# Reviewed false positives from the FDE secret scan. One gitleaks fingerprint per line.
+# dist/index.js: a library's documentation example ("abc123xyz456"), not a real key.
+32fda97aee826276103c02dfb2e02e0fd78d1f99:dist/index.js:generic-api-key:32175

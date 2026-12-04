@@ -4,6 +4,6 @@ description: A GitHub Action flow for using Eyes approvals as a PR merge gate in
 type: integration
 jira: TODO
 owner: Tim Hosey
-backup_owner: Chris Valandi
+backup_owner: Chris Allulis
 support: best-effort
 install: See README.md, "Install".
