@@ -1,0 +1,22 @@
+# FDE merge gates. The checks themselves live in applitools/fde-templates and
+# run from there, so this file never needs editing.
+name: FDE gates
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fde-gates-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  fde:
+    uses: applitools/fde-templates/.github/workflows/gates.yml@v1
+    with:
+      kind: code
+      node-version: '24'

@@ -20,6 +20,10 @@ It has four modes, each a short workflow:
 | `merge` | PR closed | Merges a merged PR's Eyes baselines into its target branch |
 | `doctor` | by hand | Checks the setup: Eyes server, keys, designers, token |
 
+## Install
+
+TODO: the exact steps a customer runs to install and use this, starting from a clean machine.
+
 ## Quick start
 
 1. Add repository (or organization) secrets:
