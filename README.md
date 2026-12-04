@@ -22,9 +22,7 @@ It has four modes, each a short workflow:
 
 ## Install
 
-TODO: the exact steps a customer runs to install and use this, starting from a clean machine.
-
-## Quick start
+Nothing to download: GitHub runs the action straight from this repository. To add it to a repo:
 
 1. Add repository (or organization) secrets:
    - `APPLITOOLS_API_KEY`: your Eyes **run** key (uploads tests, closes batches).

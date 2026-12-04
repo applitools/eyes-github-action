@@ -2,7 +2,7 @@
 name: eyes-github-action
 description: A GitHub Action flow for using Eyes approvals as a PR merge gate in GitHub
 type: integration
-jira: TODO
+jira: FDE-53
 owner: Tim Hosey
 backup_owner: Chris Allulis
 support: best-effort
