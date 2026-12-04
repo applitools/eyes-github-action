@@ -1,0 +1,9 @@
+# FDE repo metadata. All eight fields are required. The Hub and catalog read this file.
+name: eyes-github-action
+description: A GitHub Action flow for using Eyes approvals as a PR merge gate in GitHub
+type: integration
+jira: FDE-53
+owner: Tim Hosey
+backup_owner: Chris Allulis
+support: best-effort
+install: See README.md, "Install".
