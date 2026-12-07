@@ -2,3 +2,8 @@ node_modules/
 coverage/
 *.log
 .DS_Store
+
+# FDE standards: keep env files and logs out of the repo
+.env
+.env.*
+!.env.example

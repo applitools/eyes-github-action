@@ -20,7 +20,9 @@ It has four modes, each a short workflow:
 | `merge` | PR closed | Merges a merged PR's Eyes baselines into its target branch |
 | `doctor` | by hand | Checks the setup: Eyes server, keys, designers, token |
 
-## Quick start
+## Install
+
+Nothing to download: GitHub runs the action straight from this repository. To add it to a repo:
 
 1. Add repository (or organization) secrets:
    - `APPLITOOLS_API_KEY`: your Eyes **run** key (uploads tests, closes batches).
