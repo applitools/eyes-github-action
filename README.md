@@ -50,7 +50,7 @@ jobs:
       - uses: actions/setup-node@v5
         with: {node-version: 22, cache: npm}
       - run: npm ci
-      - uses: applitools/eyes-github-action@v0   # not published yet
+      - uses: applitools/eyes-github-action@v0
         with:
           apiKey: ${{ secrets.APPLITOOLS_API_KEY }}
           readApiKey: ${{ secrets.APPLITOOLS_READ_KEY }}
